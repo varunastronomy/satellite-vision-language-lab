@@ -1,3 +1,9 @@
+<!-- PORTFOLIO_VISUAL_START -->
+<p align="center">
+  <img src="assets/portfolio-header.gif" width="960" alt="Satellite Vision-Language Lab · Four CPU pilots covering questions, grounding, change captions, and search.">
+</p>
+<!-- PORTFOLIO_VISUAL_END -->
+
 # Satellite Vision-Language Lab
 
 Four CPU-runnable pilots using a small vision-language model and real satellite imagery. The experiments cover question answering, spatial grounding, temporal captions, and text-guided search. Each includes per-example predictions or rankings and reference labels.
@@ -9,7 +15,7 @@ Four CPU-runnable pilots using a small vision-language model and real satellite 
 | **Before-and-after change captions** | Uses a model-predicted increase/decrease label to produce a directional caption. Reverses each pair as a control and derives references from annotated footprint counts. | [Captions and reference counts](evidence/captions.json) |
 | **Text-to-satellite image search** | Reranks small labeled galleries of held-out Sentinel-2 tiles using the frozen model. Reports top-ranked relevance and nDCG per query. | [Queries and rankings](evidence/retrieval.json) |
 
-![SpaceNet 7 satellite crops with two marked building candidates and a before-and-after pair](examples/preview.webp)
+[SpaceNet 7 satellite crops with two marked building candidates and a before-and-after pair](examples/preview.webp)
 
 ## Pilot results
 
