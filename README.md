@@ -16,7 +16,7 @@ Four CPU-runnable pilots using a small vision-language model and real satellite 
 - **VQA** · 10/24 for the base model, the fitted adapter, and the adapter with shuffled images. This run showed no accuracy gain or measured sensitivity to the image swap.
 - **Grounding** · 4/6 correct across three sites with two supplied candidates per image.
 - **Change captions** · 3/6 correct across three time pairs and their reversed counterparts.
-- **Image search** · 2/4 queries returned a relevant tile first, with mean nDCG@5 of 0.683. Galleries contained 3–7 tiles.
+- **Image search** · 2/4 queries returned a relevant tile first, with mean nDCG@5 of 0.682. Galleries contained 3–7 tiles.
 
 ## Reproduce the pilots
 
