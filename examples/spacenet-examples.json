@@ -1,0 +1,98 @@
+[
+  {
+    "site": "L15-1389E-1284N_5557_3054_13",
+    "source_images": [
+      "global_monthly_2019_05_mosaic_L15-1389E-1284N_5557_3054_13.tif",
+      "global_monthly_2020_01_mosaic_L15-1389E-1284N_5557_3054_13.tif"
+    ],
+    "crop_xywh": [
+      380,
+      13,
+      190,
+      190
+    ],
+    "first_count": 85,
+    "second_count": 91,
+    "left_box": "red",
+    "boxes": {
+      "red": [
+        12,
+        59,
+        14,
+        63
+      ],
+      "blue": [
+        237,
+        118,
+        244,
+        126
+      ]
+    },
+    "marked": "L15-1389E-1284N-marked.png",
+    "pair": "L15-1389E-1284N-pair.png"
+  },
+  {
+    "site": "L15-1172E-1306N_4688_2967_13",
+    "source_images": [
+      "global_monthly_2019_05_mosaic_L15-1172E-1306N_4688_2967_13.tif",
+      "global_monthly_2020_01_mosaic_L15-1172E-1306N_4688_2967_13.tif"
+    ],
+    "crop_xywh": [
+      447,
+      0,
+      190,
+      190
+    ],
+    "first_count": 38,
+    "second_count": 40,
+    "left_box": "blue",
+    "boxes": {
+      "red": [
+        236,
+        202,
+        244,
+        211
+      ],
+      "blue": [
+        13,
+        94,
+        28,
+        108
+      ]
+    },
+    "marked": "L15-1172E-1306N-marked.png",
+    "pair": "L15-1172E-1306N-pair.png"
+  },
+  {
+    "site": "L15-0683E-1006N_2732_4164_13",
+    "source_images": [
+      "global_monthly_2019_05_mosaic_L15-0683E-1006N_2732_4164_13.tif",
+      "global_monthly_2020_01_mosaic_L15-0683E-1006N_2732_4164_13.tif"
+    ],
+    "crop_xywh": [
+      495,
+      834,
+      190,
+      190
+    ],
+    "first_count": 641,
+    "second_count": 650,
+    "left_box": "red",
+    "boxes": {
+      "red": [
+        11,
+        238,
+        14,
+        241
+      ],
+      "blue": [
+        227,
+        59,
+        230,
+        61
+      ]
+    },
+    "marked": "L15-0683E-1006N-marked.png",
+    "pair": "L15-0683E-1006N-pair.png"
+  }
+]

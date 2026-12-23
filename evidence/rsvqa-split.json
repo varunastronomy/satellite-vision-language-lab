@@ -1,0 +1,37 @@
+{
+  "source": "https://huggingface.co/datasets/isp-uv-es/rsvqa-lr-taco/tree/66e203bd9ba1cb113f0cef51211cc8ffcc669efb",
+  "archive_sha256": "f600092a892f3f7125bec3ab238b95074cb7f173841e13e0dc1ee1e01832f78e",
+  "split_method": "SHA-256 sort of image identifiers with seed 29",
+  "splits": {
+    "train": {
+      "images": 60,
+      "questions": 1223,
+      "families": {
+        "presence": 344,
+        "count": 359,
+        "comparison": 503,
+        "scene": 17
+      }
+    },
+    "validation": {
+      "images": 16,
+      "questions": 336,
+      "families": {
+        "scene": 5,
+        "count": 111,
+        "comparison": 134,
+        "presence": 86
+      }
+    },
+    "test": {
+      "images": 24,
+      "questions": 441,
+      "families": {
+        "scene": 7,
+        "comparison": 176,
+        "count": 133,
+        "presence": 125
+      }
+    }
+  }
+}

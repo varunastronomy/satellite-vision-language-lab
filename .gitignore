@@ -1,0 +1,5 @@
+data/
+feature-cache/
+__pycache__/
+.venv/
+*.pyc

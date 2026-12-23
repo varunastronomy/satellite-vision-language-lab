@@ -1,0 +1,120 @@
+{
+  "cases": 6,
+  "correct": 4,
+  "results": [
+    {
+      "site": "L15-1389E-1284N_5557_3054_13",
+      "image": "L15-1389E-1284N-marked.png",
+      "question": "Which marked building is farther left?",
+      "reference": "red",
+      "prediction": "red",
+      "reference_xyxy": [
+        12,
+        59,
+        14,
+        63
+      ],
+      "predicted_xyxy": [
+        12,
+        59,
+        14,
+        63
+      ]
+    },
+    {
+      "site": "L15-1389E-1284N_5557_3054_13",
+      "image": "L15-1389E-1284N-marked.png",
+      "question": "Which marked building is farther right?",
+      "reference": "blue",
+      "prediction": "blue",
+      "reference_xyxy": [
+        237,
+        118,
+        244,
+        126
+      ],
+      "predicted_xyxy": [
+        237,
+        118,
+        244,
+        126
+      ]
+    },
+    {
+      "site": "L15-1172E-1306N_4688_2967_13",
+      "image": "L15-1172E-1306N-marked.png",
+      "question": "Which marked building is farther left?",
+      "reference": "blue",
+      "prediction": "red",
+      "reference_xyxy": [
+        13,
+        94,
+        28,
+        108
+      ],
+      "predicted_xyxy": [
+        236,
+        202,
+        244,
+        211
+      ]
+    },
+    {
+      "site": "L15-1172E-1306N_4688_2967_13",
+      "image": "L15-1172E-1306N-marked.png",
+      "question": "Which marked building is farther right?",
+      "reference": "red",
+      "prediction": "blue",
+      "reference_xyxy": [
+        236,
+        202,
+        244,
+        211
+      ],
+      "predicted_xyxy": [
+        13,
+        94,
+        28,
+        108
+      ]
+    },
+    {
+      "site": "L15-0683E-1006N_2732_4164_13",
+      "image": "L15-0683E-1006N-marked.png",
+      "question": "Which marked building is farther left?",
+      "reference": "red",
+      "prediction": "red",
+      "reference_xyxy": [
+        11,
+        238,
+        14,
+        241
+      ],
+      "predicted_xyxy": [
+        11,
+        238,
+        14,
+        241
+      ]
+    },
+    {
+      "site": "L15-0683E-1006N_2732_4164_13",
+      "image": "L15-0683E-1006N-marked.png",
+      "question": "Which marked building is farther right?",
+      "reference": "blue",
+      "prediction": "blue",
+      "reference_xyxy": [
+        227,
+        59,
+        230,
+        61
+      ],
+      "predicted_xyxy": [
+        227,
+        59,
+        230,
+        61
+      ]
+    }
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "test_questions": 24,
+  "test_images": 12,
+  "train_questions": 24,
+  "steps": 4,
+  "losses": [
+    1.01655,
+    1.40653,
+    1.11821,
+    1.8126
+  ],
+  "base_correct": 10,
+  "tuned_correct": 10,
+  "tuned_shuffled_correct": 10,
+  "results": [
+    {
+      "id": "96d12e5b128b53fc2885efe47a342e37991e7965:13",
+      "image_id": "96d12e5b128b53fc2885efe47a342e37991e7965",
+      "split": "test",
+      "question": "Is a small residential building present in the image?",
+      "raw_answer": "yes",
+      "family": "presence",
+      "answer": "yes",
+      "options": [
+        "no",
+        "yes"
+      ],
+      "base": "yes",
+      "tuned": "yes",
+      "shuffled": "yes"
+    },
+    {
+      "id": "caee83ed612b90643a72b46e9e2a8a8b205fd024:18",
+      "image_id": "caee83ed612b90643a72b46e9e2a8a8b205fd024",
+      "split": "test",
+      "question": "Is there a square farmland?",
+      "raw_answer": "no",
+      "family": "presence",
+      "answer": "no",
+      "options": [
+        "no",
+        "yes"
+      ],
+      "base": "no",
+      "tuned": "no",
+      "shuffled": "no"
+    },
+    {
+      "id": "43ba3ee15aca790d8e1963eefd0a8a30c89101d2:5",
+      "image_id": "43ba3ee15aca790d8e1963eefd0a8a30c89101d2",
+      "split": "test",
+      "question": "Is a heath present in the image?",
+      "raw_answer": "yes",
+      "family": "presence",
+      "answer": "yes",
+      "options": [
+        "no",
+        "yes"
+      ],
+      "base": "no",
+      "tuned": "no",
+      "shuffled": "no"
+    },
+    {
+      "id": "b69904e8999c255d3ad9ab8fdc148fb6459594c6:11",
+      "image_id": "b69904e8999c255d3ad9ab8fdc148fb6459594c6",
+      "split": "test",
+      "question": "Is there a farmland?",
+      "raw_answer": "yes",
+      "family": "presence",
+      "answer": "yes",
+      "options": [
+        "no",
+        "yes"
+      ],
+      "base": "no",
+      "tuned": "no",
+      "shuffled": "no"
+    },
+    {
+      "id": "96d12e5b128b53fc2885efe47a342e37991e7965:21",
+      "image_id": "96d12e5b128b53fc2885efe47a342e37991e7965",
+      "split": "test",
+      "question": "Is a water area on the right of a road present?",
+      "raw_answer": "yes",
+      "family": "presence",
+      "answer": "yes",
+      "options": [
+        "yes",
+        "no"
+      ],
+      "base": "yes",
+      "tuned": "yes",
+      "shuffled": "yes"
+    },
+    {
+      "id": "b69904e8999c255d3ad9ab8fdc148fb6459594c6:3",
+      "image_id": "b69904e8999c255d3ad9ab8fdc148fb6459594c6",
+      "split": "test",
+      "question": "Is a grass area present?",
+      "raw_answer": "yes",
+      "family": "presence",
+      "answer": "yes",
+      "options": [
+        "yes",
+        "no"
+      ],
+      "base": "yes",
+      "tuned": "yes",
+      "shuffled": "yes"
+    },
+    {
+      "id": "4bef9e1976be98c79e9c545db050b80cf6e0caf7:11",
+      "image_id": "4bef9e1976be98c79e9c545db050b80cf6e0caf7",
+      "split": "test",
+      "question": "Is the number of roads equal to the number of water areas?",
+      "raw_answer": "no",
+      "family": "comparison",
+      "answer": "no",
+      "options": [
+        "no",
+        "yes"
+      ],
+      "base": "yes",
+      "tuned": "yes",
+      "shuffled": "yes"
+    },
+    {
+      "id": "950d3c01782ec7358b2b10d19200006605bb43ac:18",
+      "image_id": "950d3c01782ec7358b2b10d19200006605bb43ac",
+      "split": "test",
+      "question": "Is the number of grass areas equal to the number of buildings?",
+      "raw_answer": "no",
+      "family": "comparison",
+      "answer": "no",
+      "options": [
+        "no",
+        "yes"
+      ],
+      "base": "yes",
+      "tuned": "yes",
+      "shuffled": "yes"
+    },
+    {
+      "id": "950d3c01782ec7358b2b10d19200006605bb43ac:3",
+      "image_id": "950d3c01782ec7358b2b10d19200006605bb43ac",
+      "split": "test",
+      "question": "Is the number of water areas equal to the number of roads?",
+      "raw_answer": "no",
+      "family": "comparison",
+      "answer": "no",
+      "options": [
+        "yes",
+        "no"
+      ],
+      "base": "yes",
+      "tuned": "yes",
+      "shuffled": "yes"
+    },
+    {
+      "id": "b80f5b26dcb6db974186c9f302d66647a9519ee1:7",
+      "image_id": "b80f5b26dcb6db974186c9f302d66647a9519ee1",
+      "split": "test",
+      "question": "Are there less commercial buildings than grass areas?",
+      "raw_answer": "no",
+      "family": "comparison",
+      "answer": "no",
+      "options": [
+        "no",
+        "yes"
+      ],
+      "base": "yes",
+      "tuned": "yes",
+      "shuffled": "yes"
+    },
+    {
+      "id": "b80f5b26dcb6db974186c9f302d66647a9519ee1:17",
+      "image_id": "b80f5b26dcb6db974186c9f302d66647a9519ee1",
+      "split": "test",
+      "question": "Are there more grass areas than large commercial buildings?",
+      "raw_answer": "yes",
+      "family": "comparison",
+      "answer": "yes",
+      "options": [
+        "no",
+        "yes"
+      ],
+      "base": "no",
+      "tuned": "no",
+      "shuffled": "no"
+    },
+    {
+      "id": "43ba3ee15aca790d8e1963eefd0a8a30c89101d2:8",
+      "image_id": "43ba3ee15aca790d8e1963eefd0a8a30c89101d2",
+      "split": "test",
+      "question": "Are there more roads on the left of a water area than roads?",
+      "raw_answer": "no",
+      "family": "comparison",
+      "answer": "no",
+      "options": [
+        "no",
+        "yes"
+      ],
+      "base": "yes",
+      "tuned": "yes",
+      "shuffled": "yes"
+    },
+    {
+      "id": "96d12e5b128b53fc2885efe47a342e37991e7965:6",
+      "image_id": "96d12e5b128b53fc2885efe47a342e37991e7965",
+      "split": "test",
+      "question": "What is the amount of medium water areas?",
+      "raw_answer": "4",
+      "family": "count",
+      "answer": "1 to 10",
+      "options": [
+        "more than 1000",
+        "101 to 1000",
+        "1 to 10",
+        "11 to 100",
+        "0"
+      ],
+      "base": "1 to 10",
+      "tuned": "1 to 10",
+      "shuffled": "1 to 10"
+    },
+    {
+      "id": "2e9ba458a1dbf3cafd924f038f981691f5cb2965:0",
+      "image_id": "2e9ba458a1dbf3cafd924f038f981691f5cb2965",
+      "split": "test",
+      "question": "What is the amount of buildings?",
+      "raw_answer": "1188",
+      "family": "count",
+      "answer": "more than 1000",
+      "options": [
+        "1 to 10",
+        "0",
+        "more than 1000",
+        "101 to 1000",
+        "11 to 100"
+      ],
+      "base": "more than 1000",
+      "tuned": "more than 1000",
+      "shuffled": "more than 1000"
+    },
+    {
+      "id": "f2c7072a52827fe71ab446c3565ca04efa084b87:12",
+      "image_id": "f2c7072a52827fe71ab446c3565ca04efa084b87",
+      "split": "test",
+      "question": "What is the amount of commercial buildings on the right of a water area in the image?",
+      "raw_answer": "24",
+      "family": "count",
+      "answer": "11 to 100",
+      "options": [
+        "more than 1000",
+        "1 to 10",
+        "0",
+        "11 to 100",
+        "101 to 1000"
+      ],
+      "base": "101 to 1000",
+      "tuned": "101 to 1000",
+      "shuffled": "101 to 1000"
+    },
+    {
+      "id": "f2c7072a52827fe71ab446c3565ca04efa084b87:1",
+      "image_id": "f2c7072a52827fe71ab446c3565ca04efa084b87",
+      "split": "test",
+      "question": "What is the number of large farmlands?",
+      "raw_answer": "70",
+      "family": "count",
+      "answer": "11 to 100",
+      "options": [
+        "more than 1000",
+        "11 to 100",
+        "1 to 10",
+        "101 to 1000",
+        "0"
+      ],
+      "base": "0",
+      "tuned": "0",
+      "shuffled": "0"
+    },
+    {
+      "id": "b80f5b26dcb6db974186c9f302d66647a9519ee1:9",
+      "image_id": "b80f5b26dcb6db974186c9f302d66647a9519ee1",
+      "split": "test",
+      "question": "How many medium buildings are there?",
+      "raw_answer": "85",
+      "family": "count",
+      "answer": "11 to 100",
+      "options": [
+        "1 to 10",
+        "more than 1000",
+        "0",
+        "11 to 100",
+        "101 to 1000"
+      ],
+      "base": "0",
+      "tuned": "0",
+      "shuffled": "0"
+    },
+    {
+      "id": "96d12e5b128b53fc2885efe47a342e37991e7965:19",
+      "image_id": "96d12e5b128b53fc2885efe47a342e37991e7965",
+      "split": "test",
+      "question": "What is the amount of medium buildings?",
+      "raw_answer": "5",
+      "family": "count",
+      "answer": "1 to 10",
+      "options": [
+        "101 to 1000",
+        "1 to 10",
+        "0",
+        "more than 1000",
+        "11 to 100"
+      ],
+      "base": "11 to 100",
+      "tuned": "11 to 100",
+      "shuffled": "11 to 100"
+    },
+    {
+      "id": "b80f5b26dcb6db974186c9f302d66647a9519ee1:0",
+      "image_id": "b80f5b26dcb6db974186c9f302d66647a9519ee1",
+      "split": "test",
+      "question": "Is it a rural or an urban area",
+      "raw_answer": "urban",
+      "family": "scene",
+      "answer": "urban",
+      "options": [
+        "rural",
+        "urban"
+      ],
+      "base": "rural",
+      "tuned": "rural",
+      "shuffled": "rural"
+    },
+    {
+      "id": "4975ea685975ef32b777457a8c8ec788573cc30d:0",
+      "image_id": "4975ea685975ef32b777457a8c8ec788573cc30d",
+      "split": "test",
+      "question": "Is it a rural or an urban area",
+      "raw_answer": "urban",
+      "family": "scene",
+      "answer": "urban",
+      "options": [
+        "urban",
+        "rural"
+      ],
+      "base": "urban",
+      "tuned": "urban",
+      "shuffled": "urban"
+    },
+    {
+      "id": "ecf1cd711dd5e69e0e5a5a5ed7f62f68cbb0446e:0",
+      "image_id": "ecf1cd711dd5e69e0e5a5a5ed7f62f68cbb0446e",
+      "split": "test",
+      "question": "Is it a rural or an urban area",
+      "raw_answer": "urban",
+      "family": "scene",
+      "answer": "urban",
+      "options": [
+        "rural",
+        "urban"
+      ],
+      "base": "rural",
+      "tuned": "rural",
+      "shuffled": "rural"
+    },
+    {
+      "id": "61df65abc9c049d22e0dcf09e1c0f0c2953d30d0:0",
+      "image_id": "61df65abc9c049d22e0dcf09e1c0f0c2953d30d0",
+      "split": "test",
+      "question": "Is it a rural or an urban area",
+      "raw_answer": "rural",
+      "family": "scene",
+      "answer": "rural",
+      "options": [
+        "rural",
+        "urban"
+      ],
+      "base": "rural",
+      "tuned": "rural",
+      "shuffled": "rural"
+    },
+    {
+      "id": "caee83ed612b90643a72b46e9e2a8a8b205fd024:0",
+      "image_id": "caee83ed612b90643a72b46e9e2a8a8b205fd024",
+      "split": "test",
+      "question": "Is it a rural or an urban area",
+      "raw_answer": "urban",
+      "family": "scene",
+      "answer": "urban",
+      "options": [
+        "urban",
+        "rural"
+      ],
+      "base": "urban",
+      "tuned": "urban",
+      "shuffled": "urban"
+    },
+    {
+      "id": "950d3c01782ec7358b2b10d19200006605bb43ac:0",
+      "image_id": "950d3c01782ec7358b2b10d19200006605bb43ac",
+      "split": "test",
+      "question": "Is it a rural or an urban area",
+      "raw_answer": "rural",
+      "family": "scene",
+      "answer": "rural",
+      "options": [
+        "rural",
+        "urban"
+      ],
+      "base": "rural",
+      "tuned": "rural",
+      "shuffled": "rural"
+    }
+  ]
+}

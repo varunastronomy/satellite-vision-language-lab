@@ -1,0 +1,78 @@
+{
+  "cases": 6,
+  "correct": 3,
+  "results": [
+    {
+      "site": "L15-1389E-1284N_5557_3054_13",
+      "image": "L15-1389E-1284N-pair.png",
+      "question": "Does the right panel contain more or fewer buildings than the left panel?",
+      "reference": "more",
+      "prediction": "more",
+      "reference_counts": [
+        85,
+        91
+      ],
+      "caption": "The right panel shows more buildings than the left panel."
+    },
+    {
+      "site": "L15-1389E-1284N_5557_3054_13",
+      "image": "L15-1389E-1284N-pair-reversed.png",
+      "question": "Does the right panel contain more or fewer buildings than the left panel?",
+      "reference": "fewer",
+      "prediction": "more",
+      "reference_counts": [
+        91,
+        85
+      ],
+      "caption": "The right panel shows more buildings than the left panel."
+    },
+    {
+      "site": "L15-1172E-1306N_4688_2967_13",
+      "image": "L15-1172E-1306N-pair.png",
+      "question": "Does the right panel contain more or fewer buildings than the left panel?",
+      "reference": "more",
+      "prediction": "more",
+      "reference_counts": [
+        38,
+        40
+      ],
+      "caption": "The right panel shows more buildings than the left panel."
+    },
+    {
+      "site": "L15-1172E-1306N_4688_2967_13",
+      "image": "L15-1172E-1306N-pair-reversed.png",
+      "question": "Does the right panel contain more or fewer buildings than the left panel?",
+      "reference": "fewer",
+      "prediction": "more",
+      "reference_counts": [
+        40,
+        38
+      ],
+      "caption": "The right panel shows more buildings than the left panel."
+    },
+    {
+      "site": "L15-0683E-1006N_2732_4164_13",
+      "image": "L15-0683E-1006N-pair.png",
+      "question": "Does the right panel contain more or fewer buildings than the left panel?",
+      "reference": "more",
+      "prediction": "more",
+      "reference_counts": [
+        641,
+        650
+      ],
+      "caption": "The right panel shows more buildings than the left panel."
+    },
+    {
+      "site": "L15-0683E-1006N_2732_4164_13",
+      "image": "L15-0683E-1006N-pair-reversed.png",
+      "question": "Does the right panel contain more or fewer buildings than the left panel?",
+      "reference": "fewer",
+      "prediction": "more",
+      "reference_counts": [
+        650,
+        641
+      ],
+      "caption": "The right panel shows more buildings than the left panel."
+    }
+  ]
+}

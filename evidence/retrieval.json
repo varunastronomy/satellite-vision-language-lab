@@ -1,0 +1,130 @@
+{
+  "queries": [
+    {
+      "question": "Is there a square water area?",
+      "gallery_size": 4,
+      "positives": 2,
+      "hit_at_1": false,
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 0.5706417189553201,
+      "ranking": [
+        {
+          "image_id": "61df65abc9c049d22e0dcf09e1c0f0c2953d30d0",
+          "yes_score": 0.7848775386810303,
+          "relevant": false
+        },
+        {
+          "image_id": "73e2b35a68e36bd372f1df80dd5d3a057bd5a6dd",
+          "yes_score": 0.668336808681488,
+          "relevant": false
+        },
+        {
+          "image_id": "43ba3ee15aca790d8e1963eefd0a8a30c89101d2",
+          "yes_score": 0.6581442356109619,
+          "relevant": true
+        },
+        {
+          "image_id": "b80f5b26dcb6db974186c9f302d66647a9519ee1",
+          "yes_score": 0.6464194655418396,
+          "relevant": true
+        }
+      ]
+    },
+    {
+      "question": "Are there more water areas than commercial buildings?",
+      "gallery_size": 3,
+      "positives": 2,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 0.9197207891481876,
+      "ranking": [
+        {
+          "image_id": "f91ef2f9f7a237e3d2ac22940e1e636eb7e5b5d9",
+          "yes_score": 0.9181196093559265,
+          "relevant": true
+        },
+        {
+          "image_id": "fc384d1dcc203a5f737ccd04557ed3256bd4cc7b",
+          "yes_score": 0.8530126810073853,
+          "relevant": false
+        },
+        {
+          "image_id": "96d12e5b128b53fc2885efe47a342e37991e7965",
+          "yes_score": 0.8495104908943176,
+          "relevant": true
+        }
+      ]
+    },
+    {
+      "question": "Is there a square building?",
+      "gallery_size": 3,
+      "positives": 2,
+      "hit_at_1": true,
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 0.9197207891481876,
+      "ranking": [
+        {
+          "image_id": "caee83ed612b90643a72b46e9e2a8a8b205fd024",
+          "yes_score": 0.7357084155082703,
+          "relevant": true
+        },
+        {
+          "image_id": "fc384d1dcc203a5f737ccd04557ed3256bd4cc7b",
+          "yes_score": 0.6911896467208862,
+          "relevant": false
+        },
+        {
+          "image_id": "b80f5b26dcb6db974186c9f302d66647a9519ee1",
+          "yes_score": 0.6361449956893921,
+          "relevant": true
+        }
+      ]
+    },
+    {
+      "question": "Does the image show an urban area?",
+      "gallery_size": 7,
+      "positives": 4,
+      "hit_at_1": false,
+      "recall_at_5": 0.5,
+      "ndcg_at_5": 0.3191471544989227,
+      "ranking": [
+        {
+          "image_id": "61df65abc9c049d22e0dcf09e1c0f0c2953d30d0",
+          "yes_score": 0.7307659983634949,
+          "relevant": false
+        },
+        {
+          "image_id": "f91ef2f9f7a237e3d2ac22940e1e636eb7e5b5d9",
+          "yes_score": 0.7281749844551086,
+          "relevant": false
+        },
+        {
+          "image_id": "950d3c01782ec7358b2b10d19200006605bb43ac",
+          "yes_score": 0.6973026394844055,
+          "relevant": false
+        },
+        {
+          "image_id": "b80f5b26dcb6db974186c9f302d66647a9519ee1",
+          "yes_score": 0.6927565336227417,
+          "relevant": true
+        },
+        {
+          "image_id": "ecf1cd711dd5e69e0e5a5a5ed7f62f68cbb0446e",
+          "yes_score": 0.6903040409088135,
+          "relevant": true
+        },
+        {
+          "image_id": "caee83ed612b90643a72b46e9e2a8a8b205fd024",
+          "yes_score": 0.6869099140167236,
+          "relevant": true
+        },
+        {
+          "image_id": "4975ea685975ef32b777457a8c8ec788573cc30d",
+          "yes_score": 0.5924193263053894,
+          "relevant": true
+        }
+      ]
+    }
+  ],
+  "method": "Frozen VLM relevance reranking of labeled held-out tiles"
+}
